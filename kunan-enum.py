@@ -52,7 +52,7 @@ AUTHOR = "Kunan T. Team"
 THREADS = 50
 DEFAULT_TIMEOUT = 600
 
-# Wordlists المفضلة
+# Wordlists 
 WORDLISTS = {
     'dirs_small': '/usr/share/wordlists/dirb/common.txt',
     'dirs_medium': '/usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt',
@@ -63,7 +63,7 @@ WORDLISTS = {
 }
 
 # ═══════════════════════════════════════════════════════════════
-# الألوان - مستوحاة من المحقق كونان
+# 
 # ═══════════════════════════════════════════════════════════════
 class C:
     """ألوان الطرفية"""
@@ -959,7 +959,7 @@ class FirewallDetector:
         )
         self.rm.save_file("bypass_badchecksum.txt", bad_checksum, "firewall")
         
-        # تحليل - إذا ردّ الهدف على الحزم الخاطئة فهو لا يفحص checksum
+        
         checksum_open = re.findall(r'(\d+)/tcp\s+open', bad_checksum)
         results.append({
             'technique': 'Bad Checksum (--badsum)',

@@ -1,5 +1,5 @@
 # README.md
-cat > README.md << 'EOF'
+
 <div align="center">
 
 # 🔍 KUNAN T. - ULTIMATE ENUMERATION SUITE v3.0
@@ -65,7 +65,7 @@ cat > README.md << 'EOF'
 
 ```bash
 # Clone
-git clone https://github.com/YOUR_USERNAME/kunan-enum.git
+git clone https://github.com/alhaidri/kunan-enum.git
 cd kunan-enum
 chmod +x kunan_enum.py
 

@@ -1,0 +1,12 @@
+# .gitignore
+cat > .gitignore << 'EOF'
+kunan_enum/
+output/
+results/
+*.log
+__pycache__/
+*.pyc
+.env
+venv/
+.DS_Store
+EOF

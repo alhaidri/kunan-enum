@@ -1,0 +1,10 @@
+# requirements.txt
+cat > requirements.txt << 'EOF'
+# No external Python packages required
+# Uses Python standard library only
+# Install external tools via:
+# sudo apt install nmap gobuster nikto whatweb wpscan sslscan
+# sudo apt install enum4linux smbclient smbmap
+# sudo apt install dnsutils snmp ldap-utils
+# pip3 install wafw00f sublist3r
+EOF
